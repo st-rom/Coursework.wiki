@@ -1,0 +1,3 @@
+# Welcome to the Coursework wiki!
+
+Моя курсова робота складається із двох програм: GeoFriend та RealFriends...
